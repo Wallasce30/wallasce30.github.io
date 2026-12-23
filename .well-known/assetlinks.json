@@ -1,1 +1,8 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.wallasce30.bibliapromax","sha256_cert_fingerprints":["45:6C:B0:F4:C8:80:98:A6:D2:FB:2A:1D:50:57:EF:51:5A:6B:43:93:90:85:80:E5:58:3E:85:BF:54:10:AD:06"]}}]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wallasce30.bibliapromax",
+        "sha256_cert_fingerprints": ["BD:40:75:F3:C4:FB:48:D6:F2:67:B2:32:56:14:F9:BF:F9:3E:72:63:36:30:A6:4E:F4:2E:63:77:A9:77:01:86"]
+      }
+    }]
